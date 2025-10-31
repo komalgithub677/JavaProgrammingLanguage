@@ -1,0 +1,13 @@
+public class HalfPyramid {
+    public static void main(String[] args) {
+        int n = 4;
+        int num = 1;
+        for (int line = 1; line <= n; line++) {
+            for (int number = 1; number <= (n - line + 1); number++) {
+                System.out.print(num);
+                num++;
+            }
+            System.out.println();
+        }
+    }
+}
